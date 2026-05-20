@@ -1,0 +1,37 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/actors/player.gd" id="1_player"]
+[ext_resource type="Script" path="res://scripts/combat/weapon_controller.gd" id="2_weapon_controller"]
+[ext_resource type="Script" path="res://scripts/combat/red_laser_weapon.gd" id="3_red_laser"]
+[ext_resource type="Script" path="res://scripts/combat/blue_shock_weapon.gd" id="4_blue_shock"]
+[ext_resource type="Script" path="res://scripts/camera/game_camera.gd" id="5_camera"]
+[ext_resource type="Script" path="res://scripts/combat/stress_field_weapon.gd" id="6_stress_field"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_player"]
+radius = 18.0
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_player")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_player")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+enabled = true
+position_smoothing_enabled = true
+position_smoothing_speed = 7.0
+script = ExtResource("5_camera")
+
+[node name="WeaponController" type="Node2D" parent="."]
+script = ExtResource("2_weapon_controller")
+
+[node name="RedLaserWeapon" type="Node2D" parent="WeaponController"]
+script = ExtResource("3_red_laser")
+
+[node name="BlueShockWeapon" type="Node2D" parent="WeaponController"]
+script = ExtResource("4_blue_shock")
+
+[node name="StressFieldWeapon" type="Node2D" parent="WeaponController"]
+script = ExtResource("6_stress_field")

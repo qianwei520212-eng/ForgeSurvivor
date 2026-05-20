@@ -1,0 +1,98 @@
+keys,en,zh_CN
+UI_CORE_UPGRADE,Core Upgrade,核心升级
+UI_WAVE_FORMAT,Wave %d,第 %d 波
+UI_TIME_FORMAT,Time %ds,剩余 %d 秒
+UI_KILLS_FORMAT,Kills %d,击杀 %d
+UI_LEVEL_HP_FORMAT,Level %d   HP %d/%d,等级 %d   生命 %d/%d
+UI_WEAPONS_HEADER,Weapons:,武器：
+UI_WEAPONS_NONE,Weapons: None,武器：无
+UI_WEAPON_LEVEL_FORMAT,%s Lv.%d,%s 等级 %d
+UI_WAVE_STARTED_FORMAT,Wave %d started,第 %d 波开始
+SHOP_TITLE,Forge Shop,锻炉商店
+SHOP_TITLE_WAVE_COMPLETE_FORMAT,Forge Shop - Wave %d Complete,锻炉商店 - 第 %d 波完成
+SHOP_BODY_PLACEHOLDER,Shop purchases are a placeholder for now. Continue when ready.,商店购买功能暂未开放。准备好后继续下一波。
+SHOP_BODY_KILLS_FORMAT,Kills this wave: %d,本波击杀：%d
+SHOP_START_NEXT_WAVE,Start Next Wave,开始下一波
+SHOP_START_WAVE_FORMAT,Start Wave %d,开始第 %d 波
+UI_UPGRADE_UNKNOWN_NAME,Unknown Upgrade,未知升级
+UI_UPGRADE_UNKNOWN_DESCRIPTION,No description.,暂无描述
+CATEGORY_ATTACK,Attack,攻击
+CATEGORY_SURVIVAL,Survival,生存
+CATEGORY_MOBILITY,Mobility,机动
+CATEGORY_WEAPON,Weapon,武器
+CATEGORY_SPECIAL,Special,特殊
+RARITY_COMMON,Common,普通
+RARITY_RARE,Rare,稀有
+RARITY_EPIC,Epic,史诗
+RARITY_LEGENDARY,Legendary,传说
+UI_GOLD_FORMAT,Gold %d,金币 %d
+UI_BOSS_WARNING_FORMAT,%s has entered the forge!,%s 进入锻炉！
+WEAPON_GENERIC,Weapon,武器
+WEAPON_RED_LASER,Red Laser,红色激光
+WEAPON_BLUE_SHOCK,Blue Shock,蓝色冲击
+WEAPON_STRESS_FIELD,Stress Field,应力场
+ENEMY_SLAG_WORKER,Slag Worker,熔渣工
+ENEMY_QUENCH_SPRINTER,Quench Sprinter,淬火疾行者
+ENEMY_INGOT_BRUTE,Ingot Brute,铸锭重卫
+ENEMY_SPARK_DASHER,Spark Dasher,火花冲刺者
+ENEMY_VOLATILE_CORE,Volatile Core,易爆核心
+ENEMY_FORGE_WARDEN,Forge Warden,锻炉守卫
+ENEMY_ANVIL_TITAN,Anvil Titan,铁砧泰坦
+AFFIX_GIANT,Giant,巨型
+AFFIX_SWIFT,Swift,迅捷
+AFFIX_HARDENED,Hardened,硬化
+AFFIX_EXPLOSIVE,Explosive,爆裂
+AFFIX_REGENERATING,Regenerating,再生
+UPGRADE_THERMAL_CALIBRATION_NAME,Thermal Calibration,热能校准
+UPGRADE_THERMAL_CALIBRATION_DESC,All damage +8%.,所有伤害 +8%。
+UPGRADE_FOCUSED_MELT_CYCLE_NAME,Focused Melt Cycle,聚焦熔化循环
+UPGRADE_FOCUSED_MELT_CYCLE_DESC,Red Laser level +1.,红色激光等级 +1。
+UPGRADE_TWIN_BEAM_PRESSURE_NAME,Twin Beam Pressure,双束压制
+UPGRADE_TWIN_BEAM_PRESSURE_DESC,Red Laser and Blue Shock level +1.,红色激光和蓝色冲击等级 +1。
+UPGRADE_REINFORCED_CORE_NAME,Reinforced Core,强化核心
+UPGRADE_REINFORCED_CORE_DESC,Max health +20 and heal 20.,生命上限 +20 并恢复 20。
+UPGRADE_COOLING_PLATING_NAME,Cooling Plating,冷却装甲
+UPGRADE_COOLING_PLATING_DESC,Max health +35 and heal 15.,生命上限 +35 并恢复 15。
+UPGRADE_EMERGENCY_ANNEAL_NAME,Emergency Anneal,紧急退火
+UPGRADE_EMERGENCY_ANNEAL_DESC,Max health +15 and heal 60.,生命上限 +15 并恢复 60。
+UPGRADE_SERVO_TUNING_NAME,Servo Tuning,伺服调校
+UPGRADE_SERVO_TUNING_DESC,Move speed +24.,移动速度 +24。
+UPGRADE_MAGNETIC_SKIDS_NAME,Magnetic Skids,磁力滑轨
+UPGRADE_MAGNETIC_SKIDS_DESC,Move speed +35 and pickup radius +16.,移动速度 +35 拾取范围 +16。
+UPGRADE_PHASE_STEP_RAILS_NAME,Phase-Step Rails,相位步进导轨
+UPGRADE_PHASE_STEP_RAILS_DESC,Move speed +50.,移动速度 +50。
+UPGRADE_LONGER_MELT_LINE_NAME,Longer Melt Line,延长熔线
+UPGRADE_LONGER_MELT_LINE_DESC,Red Laser level +1.,红色激光等级 +1。
+UPGRADE_BLUE_SHOCK_MASS_NAME,Blue Shock Mass,蓝色冲击增重
+UPGRADE_BLUE_SHOCK_MASS_DESC,Blue Shock level +1.,蓝色冲击等级 +1。
+UPGRADE_WIDE_FORGING_RING_NAME,Wide Forging Ring,宽幅锻打环
+UPGRADE_WIDE_FORGING_RING_DESC,Blue Shock explosion radius +18.,蓝色冲击爆炸半径 +18。
+UPGRADE_RAPID_HAMMER_CYCLE_NAME,Rapid Hammer Cycle,高速锻打循环
+UPGRADE_RAPID_HAMMER_CYCLE_DESC,Blue Shock level +1.,蓝色冲击等级 +1。
+UPGRADE_PIERCING_HEAT_NAME,Piercing Heat,穿透热流
+UPGRADE_PIERCING_HEAT_DESC,Red Laser damage +18% and range +40.,红色激光伤害 +18% 射程 +40。
+UPGRADE_STRESS_FIELD_TUNING_NAME,Stress Field Tuning,应力场调谐
+UPGRADE_STRESS_FIELD_TUNING_DESC,Stress Field level +1.,应力场等级 +1。
+UPGRADE_COMPRESSED_STRESS_RING_NAME,Compressed Stress Ring,压缩应力环
+UPGRADE_COMPRESSED_STRESS_RING_DESC,Stress Field level +1 and range +18.,应力场等级 +1 范围 +18。
+UPGRADE_MAGNETIZED_COLLECTOR_NAME,Magnetized Collector,磁化收集器
+UPGRADE_MAGNETIZED_COLLECTOR_DESC,Experience pickup radius +30.,经验拾取范围 +30。
+UPGRADE_FORGE_SYNCHRONIZER_NAME,Forge Synchronizer,锻炉同步器
+UPGRADE_FORGE_SYNCHRONIZER_DESC,Red Laser damage +12% and Blue Shock cooldown -10%.,红色激光伤害 +12% 蓝色冲击冷却 -10%。
+UPGRADE_TRI_WEAPON_PROTOCOL_NAME,Tri-Weapon Protocol,三武器协议
+UPGRADE_TRI_WEAPON_PROTOCOL_DESC,Red Laser +1 / Blue Shock +1 / Stress Field +1.,红色激光 +1 / 蓝色冲击 +1 / 应力场 +1。
+UPGRADE_CRYSTAL_RESONATOR_NAME,Crystal Resonator,晶体谐振器
+UPGRADE_CRYSTAL_RESONATOR_DESC,Pickup radius +45 and all damage +5%.,拾取范围 +45 所有伤害 +5%。
+UPGRADE_PROTOTYPE_OVERDRIVE_NAME,Prototype Overdrive,原型超载
+UPGRADE_PROTOTYPE_OVERDRIVE_DESC,All damage +18% and move speed +20.,所有伤害 +18% 移动速度 +20。
+UPGRADE_SOLAR_FORGE_CORE_NAME,Solar Forge Core,太阳锻炉核心
+UPGRADE_SOLAR_FORGE_CORE_DESC,All damage +32%.,所有伤害 +32%。
+UPGRADE_TOTAL_WEAPON_SYNC_NAME,Total Weapon Sync,全武器同步
+UPGRADE_TOTAL_WEAPON_SYNC_DESC,All weapon levels +2.,全部武器等级 +2。
+UPGRADE_PHOENIX_COOLING_LOOP_NAME,Phoenix Cooling Loop,凤凰冷却回路
+UPGRADE_PHOENIX_COOLING_LOOP_DESC,Max health +60 and heal 120.,生命上限 +60 并恢复 120。
+PAUSE_TITLE,Paused,已暂停
+PAUSE_RESUME,Resume,继续
+PAUSE_QUIT,Quit,退出
+DEATH_TITLE,Core Destroyed,核心已损毁
+DEATH_RETRY,Retry,重试

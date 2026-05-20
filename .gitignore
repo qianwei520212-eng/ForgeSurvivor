@@ -1,0 +1,33 @@
+# Godot generated/cache files
+.godot/
+.import/
+
+# Godot generated translation binaries from CSV
+*.translation
+
+# Local export/build outputs
+build/
+exports/
+export/
+*.exe
+*.pck
+*.zip
+*.7z
+*.rar
+*.dmg
+*.app
+*.x86_64
+*.arm64
+
+# Editor/OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs/temp
+*.log
+*.tmp
+*.bak
+*.swp
